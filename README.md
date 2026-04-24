@@ -2,7 +2,7 @@
 
 A transformer-based anomaly detector for MLB pitch manipulation, built to investigate whether the Clase/Ortiz pitch-fixing scandal is detectable from public Statcast data alone.
 
-Write-up: [Detecting Rigged Pitches: Building a Transformer-Based Anomaly Detector for the Clase Scandal](https://dylanfeldman.me/blog/detecting-rigged-pitches-transformer-anomaly-detector-clase-scandal)
+Write-up: [Detecting Rigged Pitches: Building a Transformer-Based Anomaly Detector for the Clase Scandal](https://dylanfeldman.me/blog/misc/detecting-rigged-pitches-transformer-anomaly-detector-clase-scandal/)
 
 ## Setup
 
