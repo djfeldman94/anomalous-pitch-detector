@@ -1,0 +1,11 @@
+pybaseball
+pandas
+numpy
+torch
+scikit-learn
+xgboost
+matplotlib
+seaborn
+jupyter
+optuna
+mlflow
